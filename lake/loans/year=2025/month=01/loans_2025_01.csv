@@ -1,0 +1,9 @@
+loan_id,loan_date,campus,item_category
+9,2025-01-03,StPaul,graphics_tablet
+10,2025-01-05,Online,VR_headset
+11,2025-01-07,StPaul,microphone
+12,2025-01-09,StPaul,laptop
+13,2025-01-12,Online,drone
+14,2025-01-15,StPaul,smartwatch
+15,2025-01-18,Online,3D_printer
+16,2025-01-22,StPaul,robotics_kit
